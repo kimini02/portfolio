@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { gsap, goTo } from '../lib/motion'
 
-const links = [['소개', '#about'], ['프로젝트', '#work'], ['경력·교육', '#journey'], ['기술 스택', '#skills'], ['수상·성과', '#milestones']]
+const links = [['소개', '#about'], ['프로젝트', '#work'], ['경력·교육', '#journey'], ['역량·도구', '#skills'], ['수상·성과', '#milestones']]
 
 export default function Nav({ ready }) {
   const ref = useRef(null)

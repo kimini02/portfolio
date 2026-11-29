@@ -67,8 +67,8 @@ export default function Skills() {
       <div className="wrap">
         <div className="sec-head sk-head">
           <div>
-            <span className="pill">기술 스택</span>
-            <h2 className="h2 sk-title">제가 쓰는 <span className="hl">기술<Squiggle /></span></h2>
+            <span className="pill">역량·도구</span>
+            <h2 className="h2 sk-title">제가 쓰는 <span className="hl">도구<Squiggle /></span></h2>
           </div>
           <div className="sk-side">
             <button className="btn btn-line" onClick={() => layout(true)}>섞기 ✦</button>
