@@ -19,7 +19,8 @@ export const profile = {
 
 // 소개 문구 아래 숫자
 export const heroCounts = [
-  { value: '4건', label: '기획·발표 자료로 참여한 수상' },
+  { value: '6건', label: '공모전 수상' },
+  { value: '960시간', label: '웹 개발 과정 수료' },
   { value: '192시간', label: 'PM 양성 과정 수료' },
 ]
 
