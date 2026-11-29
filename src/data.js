@@ -10,7 +10,7 @@ export const profile = {
   full: '김민희',
   role: '서비스 기획자',
   email: 'alsgmlwin513@gmail.com',
-  intro: '문제를 정의하고, 개발할 수 있는 요구사항과 화면으로 구체화합니다.',
+  intro: '게임콘텐츠학과에서 기획과 개발을 함께 배우고, 공모전과 팀 프로젝트에서 아이디어를 기획안으로 구체화해 왔습니다.',
   github: 'https://github.com/kimini02',
   blog: 'https://mini-0923.tistory.com',
   resume: '', // 공개 배포에서는 숨김 (원본: private-pdfs/resume.pdf, 휴대폰 번호 포함)
@@ -21,7 +21,6 @@ export const profile = {
 export const heroCounts = [
   { value: '4건', label: '기획·발표 자료로 참여한 수상' },
   { value: '192시간', label: 'PM 양성 과정 수료' },
-  { value: '요구사항 162건', label: '정의·추적 참여 (6인 팀)' },
 ]
 
 export const about = {
@@ -30,7 +29,7 @@ export const about = {
   // 첫 문단은 크게, 나머지는 본문 크기. **별표 두 개** 사이 글자는 굵게 표시됩니다
   paragraphs: [
     '끝까지 파고들고, 함께 성장하는 기획자 김민희입니다.',
-    '통계와 사용자 반응에서 문제를 찾고, 개발할 수 있는 요구사항과 화면으로 구체화합니다. 백엔드 개발 경험이 있어 정책과 예외 상황까지 함께 설계합니다.',
+    '공모전에서는 통계와 관광객 리뷰로 문제를 찾아 기획안을 만들었고, 팀 프로젝트에서는 요구사항 정의와 WBS·Jira 일정 관리에 참여했습니다. 백엔드 인턴 경험을 바탕으로 개발 과정까지 이해하며 실현 가능한 서비스를 기획하고자 합니다.',
   ],
 }
 
