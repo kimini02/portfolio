@@ -5,6 +5,7 @@ import Art from './Art'
 import { Squiggle } from './Bits'
 import Wave from './Wave'
 import ProjectDetail from './ProjectDetail'
+import PlanDetail from './PlanDetail'
 
 const slugInUrl = () => location.hash.match(/^#\/projects\/([\w-]+)$/)?.[1] ?? null
 
@@ -88,7 +89,7 @@ export default function Work() {
           {projects.map((p, i) => <ProjectCard key={p.title} p={p} i={i} onOpen={open} />)}
         </div>
       </div>
-      {current && <ProjectDetail project={current} onClose={close} />}
+      {current && (current.kind === 'plan' ? <PlanDetail project={current} onClose={close} /> : <ProjectDetail project={current} onClose={close} />)}
     </section>
   )
 }
